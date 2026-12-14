@@ -91,3 +91,5 @@ Ids listed in `remove` are deleted first. Then an element whose id already exist
 | Local | `http://localhost:11434/v1/chat/completions` | The endpoint path picks the format: OpenAI-compatible, or Ollama native `/api/chat` or `/api/generate`. For Ollama from `file://`, start it with `OLLAMA_ORIGINS=*`. |
 
 API keys stay in this browser's `localStorage`. They are sent only to the provider you select. Use restricted keys, because anyone with access to this browser profile can read them.
+
+**URL and key in the link.** The provider can be set up from the address the tool is opened with, e.g. `index.html#url=https://<litellm-host>/v1&nyckel=<key>` for a local OpenAI-compatible endpoint (LiteLLM), or `index.html#provider=claude&nyckel=<key>` for another provider (`claude`, `gemini`, `hf`, `local`; `key=` works as well as `nyckel=`). The values are saved as if typed in **Settings…** and removed from the address bar at once; a new URL must be approved in a dialog, since the key and the analysis are sent there. Use `#`, not `?`: what follows `#` is never sent to the web server. The link holds the key: treat it like a password.
