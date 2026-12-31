@@ -1,0 +1,10 @@
+[extend]
+useDefault = true
+
+# The offline demo inlines a minified library where "keyCount" looks like a key to gitleaks.
+[[allowlists]]
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''mermaid-stpa/demo/index\.offline\.html''']
+regexTarget = "match"
+regexes = ['''keyCount''']
